@@ -263,7 +263,7 @@
     - https://x.com/OpenHandsDev
   details: Open-source platform for software engineering agents, with a local GUI, CLI, SDK, and hosted cloud.
   price: Freemium
-  github_stars: 94000
+  github_stars: 95000
   opensource: true
   os: [macos, linux, windows, web]
 
@@ -435,7 +435,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 143000
+  github_stars: 145000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -562,7 +562,7 @@
   links:
     - https://github.com/Runfusion/Fusion
   price: Free
-  github_stars: 1300
+  github_stars: 1400
   opensource: true
   os: [macos, linux, windows, web]
 
@@ -773,7 +773,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 83000
+  github_stars: 84000
   opensource: true
   os: [macos, linux, windows]
 
