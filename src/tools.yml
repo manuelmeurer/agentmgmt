@@ -6,7 +6,7 @@
     - https://play.google.com/store/apps/details?id=com.kangentic.mobile
   details: Open-source desktop Kanban board where each column runs a coding agent CLI (Claude Code, Codex, Gemini, Cursor, Copilot, OpenCode and more) with its own model, effort and permission mode, and each task gets its own git worktree. Columns run automations on enter, turn end and exit, workflows link tasks that wait on each other, and a local MCP server lets agents create and move cards. iOS and Android companion over an end-to-end encrypted relay.
   price: Free
-  github_stars: 0
+  github_stars: 200
   opensource: true
   os: [windows, macos, linux, ios, android]
 
@@ -195,7 +195,7 @@
     - https://github.com/davidondrej/cloudroom-core
   details: Desktop app that runs Claude Code, Codex, Pi, OpenCode, Cursor, and other agents locally or in sandboxed cloud threads, with subagents on any model via OpenRouter.
   price: Freemium
-  github_stars: 2000
+  github_stars: 2100
   opensource: true
   os: [macos, linux]
 
@@ -413,7 +413,7 @@
     - https://x.com/trySynara
     - https://github.com/Emanuele-web04/synara
   price: Free
-  github_stars: 2300
+  github_stars: 2400
   opensource: true
   os: [macos, linux, windows]
 
@@ -447,7 +447,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 145000
+  github_stars: 147000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -615,7 +615,7 @@
   links:
     - https://github.com/njbrake/agent-of-empires
   price: Free
-  github_stars: 5100
+  github_stars: 5200
   opensource: true
   os: [macos, linux, web]
 
@@ -654,7 +654,7 @@
   links:
     - https://github.com/ogulcancelik/herdr
   price: Free
-  github_stars: 53000
+  github_stars: 54000
   opensource: true
   os: [macos, linux]
 
@@ -785,7 +785,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 84000
+  github_stars: 85000
   opensource: true
   os: [macos, linux, windows]
 
