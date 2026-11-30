@@ -1,3 +1,15 @@
+- name: Kangentic
+  url: https://kangentic.com/
+  links:
+    - https://github.com/Kangentic/kangentic
+    - https://apps.apple.com/app/kangentic/id6794952339
+    - https://play.google.com/store/apps/details?id=com.kangentic.mobile
+  details: Open-source desktop Kanban board where each column runs a coding agent CLI (Claude Code, Codex, Gemini, Cursor, Copilot, OpenCode and more) with its own model, effort and permission mode, and each task gets its own git worktree. Columns run automations on enter, turn end and exit, workflows link tasks that wait on each other, and a local MCP server lets agents create and move cards. iOS and Android companion over an end-to-end encrypted relay.
+  price: Free
+  github_stars: 0
+  opensource: true
+  os: [windows, macos, linux, ios, android]
+
 - name: Reliant
   url: https://reliantlabs.io/
   links:
