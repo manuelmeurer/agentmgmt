@@ -122,7 +122,7 @@
     - https://github.com/dagoSte/squadra
   details: Local skill and Python toolkit for coordinating Claude Code, Codex, and interactive Cursor windows, with a shared task registry, file-bound checks, non-author reviews, and a browser dashboard.
   price: Free
-  github_stars: 1000
+  github_stars: 900
   opensource: true
   os: [macos]
 
@@ -207,7 +207,7 @@
     - https://discord.gg/W6Pb8KuHfg
   details: Multi-device web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, & much more. Fully end-to-end encrypted
   price: Free
-  github_stars: 2300
+  github_stars: 2400
   opensource: true
   os: [macos, linux, windows]
 
@@ -217,7 +217,7 @@
     - https://github.com/hardbeat920/monocode
   details: Desktop GUI that runs your installed Claude Code, Codex, Cursor, OpenCode, and other CLI agents in tabbed, splittable sessions, with optional worktrees, agent-driven orchestration, and experimental remote hosts.
   price: Free
-  github_stars: 4200
+  github_stars: 4300
   opensource: true
   os: [macos, linux, windows]
 
@@ -447,7 +447,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 147000
+  github_stars: 150000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -615,7 +615,7 @@
   links:
     - https://github.com/njbrake/agent-of-empires
   price: Free
-  github_stars: 5200
+  github_stars: 5300
   opensource: true
   os: [macos, linux, web]
 
@@ -635,7 +635,7 @@
     - https://discord.gg/jz8T2uahpH
     - https://github.com/getpaseo/paseo
   price: Free
-  github_stars: 26000
+  github_stars: 27000
   opensource: true
   os: [macos, linux, windows, web, android, ios]
 
@@ -785,7 +785,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 85000
+  github_stars: 86000
   opensource: true
   os: [macos, linux, windows]
 
