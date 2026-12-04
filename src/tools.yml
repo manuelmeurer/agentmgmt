@@ -207,7 +207,7 @@
     - https://discord.gg/W6Pb8KuHfg
   details: Multi-device web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, & much more. Fully end-to-end encrypted
   price: Free
-  github_stars: 2400
+  github_stars: 2500
   opensource: true
   os: [macos, linux, windows]
 
@@ -307,7 +307,7 @@
     - https://github.com/zeronsh/zeron
   details: Native workspace for managing coding agents, with live diffs and optional multi-device session control.
   price:
-  github_stars: 3800
+  github_stars: 3900
   opensource: true
   os: [macos, linux, windows]
 
@@ -447,7 +447,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 153000
+  github_stars: 156000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -522,7 +522,7 @@
     - https://discord.gg/ZYRSdnwwKA
     - https://github.com/openchamber/openchamber
   price: Free
-  github_stars: 13000
+  github_stars: 14000
   opensource: true
   os: [macos, web]
 
@@ -785,7 +785,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 88000
+  github_stars: 89000
   opensource: true
   os: [macos, linux, windows]
 
