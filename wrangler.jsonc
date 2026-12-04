@@ -1,7 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "agentmgmt",
-  "compatibility_date": "2026-09-12",
+  "compatibility_date": "2026-12-01",
   "compatibility_flags": [
     "no_nodejs_compat",
     "no_nodejs_compat_v2"
