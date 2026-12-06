@@ -122,7 +122,7 @@
     - https://github.com/dagoSte/squadra
   details: Local skill and Python toolkit for coordinating Claude Code, Codex, and interactive Cursor windows, with a shared task registry, file-bound checks, non-author reviews, and a browser dashboard.
   price: Free
-  github_stars: 900
+  github_stars: 1100
   opensource: true
   os: [macos]
 
@@ -447,7 +447,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 158000
+  github_stars: 160000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -533,7 +533,7 @@
     - https://x.com/emdashsh
     - https://github.com/generalaction/emdash
   price: Free
-  github_stars: 6300
+  github_stars: 6400
   opensource: true
   os: [macos, linux, windows]
 
@@ -698,7 +698,7 @@
     - https://x.com/ao_build
     - https://discord.com/invite/UZv7JjxbwG
   price: Free
-  github_stars: 15000
+  github_stars: 16000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -785,7 +785,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 90000
+  github_stars: 91000
   opensource: true
   os: [macos, linux, windows]
 
