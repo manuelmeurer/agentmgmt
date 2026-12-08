@@ -207,7 +207,7 @@
     - https://discord.gg/W6Pb8KuHfg
   details: Multi-device web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, & much more. Fully end-to-end encrypted
   price: Free
-  github_stars: 2600
+  github_stars: 2700
   opensource: true
   os: [macos, linux, windows]
 
@@ -447,7 +447,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 163000
+  github_stars: 166000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -596,7 +596,7 @@
     - https://github.com/kdlbs/kandev
     - https://discord.gg/gWdCPGcFCD
   price: Free
-  github_stars: 1200
+  github_stars: 1300
   opensource: true
   os: [macos, linux, windows, web]
 
@@ -615,7 +615,7 @@
   links:
     - https://github.com/njbrake/agent-of-empires
   price: Free
-  github_stars: 5300
+  github_stars: 5400
   opensource: true
   os: [macos, linux, web]
 
@@ -635,7 +635,7 @@
     - https://discord.gg/jz8T2uahpH
     - https://github.com/getpaseo/paseo
   price: Free
-  github_stars: 27000
+  github_stars: 28000
   opensource: true
   os: [macos, linux, windows, web, android, ios]
 
@@ -785,7 +785,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 92000
+  github_stars: 93000
   opensource: true
   os: [macos, linux, windows]
 
