@@ -195,7 +195,7 @@
     - https://github.com/davidondrej/cloudroom-core
   details: Desktop app that runs Claude Code, Codex, Pi, OpenCode, Cursor, and other agents locally or in sandboxed cloud threads, with subagents on any model via OpenRouter.
   price: Freemium
-  github_stars: 2200
+  github_stars: 2300
   opensource: true
   os: [macos, linux]
 
@@ -447,7 +447,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 166000
+  github_stars: 169000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -585,7 +585,7 @@
     - https://github.com/maddada/Ghostex
     - https://x.com/maddada
   price: Free
-  github_stars: 1800
+  github_stars: 1900
   opensource: true
   os: [macos, android, ios]
 
@@ -615,7 +615,7 @@
   links:
     - https://github.com/njbrake/agent-of-empires
   price: Free
-  github_stars: 5400
+  github_stars: 5500
   opensource: true
   os: [macos, linux, web]
 
@@ -785,7 +785,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 93000
+  github_stars: 95000
   opensource: true
   os: [macos, linux, windows]
 
