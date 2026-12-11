@@ -217,7 +217,7 @@
     - https://github.com/hardbeat920/monocode
   details: Desktop GUI that runs your installed Claude Code, Codex, Cursor, OpenCode, and other CLI agents in tabbed, splittable sessions, with optional worktrees, agent-driven orchestration, and experimental remote hosts.
   price: Free
-  github_stars: 4300
+  github_stars: 4400
   opensource: true
   os: [macos, linux, windows]
 
@@ -447,7 +447,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 173000
+  github_stars: 176000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -785,7 +785,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 96000
+  github_stars: 97000
   opensource: true
   os: [macos, linux, windows]
 
