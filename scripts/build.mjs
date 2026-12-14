@@ -15,7 +15,7 @@ import {
 } from "../src/render-tools.mjs";
 
 const REQUIRED_KEYS = ["name", "url", "github_stars", "opensource", "os"];
-const OPTIONAL_KEYS = ["icon_url", "links", "details", "price", "table"];
+const OPTIONAL_KEYS = ["icon_url", "links", "details", "price", "table", "dead"];
 const OS_VALUES = PLATFORMS.map(({ value }) => value);
 
 const exec = promisify(execFile);
@@ -118,6 +118,8 @@ function validateTools(tools) {
       error(`github_stars must be a non-negative integer, got ${JSON.stringify(tool.github_stars)}`);
     if ("opensource" in tool && typeof tool.opensource !== "boolean")
       error(`opensource must be true or false, got ${JSON.stringify(tool.opensource)}`);
+    if (tool.dead != null && tool.dead !== true)
+      error(`dead must be true or omitted, got ${JSON.stringify(tool.dead)}`);
     if (tool.table != null && tool.table !== "extra")
       error(`table must be extra or omitted, got ${JSON.stringify(tool.table)}`);
 

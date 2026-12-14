@@ -330,6 +330,7 @@
   os: [macos]
 
 - name: den
+  dead: true
   url: https://useden.ai/
   links:
     - https://x.com/oyabun
@@ -380,7 +381,7 @@
 - name: OpenScout
   url: https://openscout.app/
   links:
-    - https://github.com/arach/openscout
+    - https://github.com/openscout-app/scout
   price: Free
   github_stars: 0
   opensource: true

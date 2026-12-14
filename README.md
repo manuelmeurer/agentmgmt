@@ -18,6 +18,7 @@ Edit [`src/tools.yml`](src/tools.yml) and open a PR. Each entry looks like:
   github_stars: 0              # populated by the daily workflow
   opensource: true             # or false
   os: [macos, linux, windows, web, android, ios]   # any non-empty subset; use "web" for cloud-only tools
+  dead: true                   # optional; discontinued tools are dimmed, sorted last, and skipped by the star refresh
 ```
 
 Fields with no value can be left blank (e.g. `details:`).
@@ -48,7 +49,7 @@ Configuration: [`wrangler.jsonc`](wrangler.jsonc).
 
 ## Daily star refresh
 
-[`.github/workflows/update-stars.yml`](.github/workflows/update-stars.yml) runs once a day, calls the GitHub API for each entry's GitHub URL in `links`, validates the result with a build, commits `src/tools.yml` directly to `main`, and syncs the `deploy` branch with `main`. Unchanged runs skip the commit. The script is at [`scripts/update-stars.mjs`](scripts/update-stars.mjs).
+[`.github/workflows/update-stars.yml`](.github/workflows/update-stars.yml) runs once a day, calls the GitHub API for each non-dead entry's GitHub URL in `links`, validates the result with a build, commits `src/tools.yml` directly to `main`, and syncs the `deploy` branch with `main`. Unchanged runs skip the commit. The script is at [`scripts/update-stars.mjs`](scripts/update-stars.mjs).
 
 ## License & intent
 

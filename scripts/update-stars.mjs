@@ -10,6 +10,8 @@ const blocks = text.split(/\n(?=- name:)/);
 let updated = 0;
 for (let i = 0; i < blocks.length; i++) {
   const block = blocks[i];
+  if (/^\s*dead:\s*true\s*$/m.test(block))
+    continue;
   const repo = findGithubRepo(block);
   if (!repo)
     continue;

@@ -24,6 +24,7 @@ export function renderToolRows(tools, sortKey = "name", direction = "asc", osFil
   const sort = SORTS[sortKey] || SORTS.name;
   const sign = direction === "desc" ? -1 : 1;
   const comparator = (a, b) =>
+    !!a.dead - !!b.dead ||
     (sort.present ? !!sort.present(b) - !!sort.present(a) : 0) ||
     sign * sort.compare(a, b) ||
     byName(a, b);
@@ -99,15 +100,18 @@ function renderRow(tool) {
         .map(renderLinkIcon)
         .join("")}</div>`
     : `<span class="text-neutral-600">—</span>`;
+  const deadBadge = tool.dead
+    ? `<span class="ml-2 inline-flex items-center whitespace-nowrap rounded-full border border-red-500/20 bg-red-500/10 px-2 py-0.5 text-xs font-medium text-red-300" title="Project appears to be discontinued">Dead</span>`
+    : "";
   return `
-    <tr class="transition hover:bg-neutral-900/40">
+    <tr class="transition hover:bg-neutral-900/40${tool.dead ? " opacity-50" : ""}">
       <td class="px-6 py-4 font-medium text-neutral-100">
         <a href="${escapeAttr(tool.url)}" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-3 text-neutral-100 transition hover:text-white">
           ${faviconHtml}
-          <span>${escapeHtml(tool.name)}</span>
+          <span${tool.dead ? ` class="line-through"` : ""}>${escapeHtml(tool.name)}</span>
           ${externalLinkSvg}
-        </a>
+        </a>${deadBadge}
       </td>
       <td class="px-6 py-4">${renderOs(tool.os)}</td>
       <td class="px-6 py-4">${linkFavicons}</td>
