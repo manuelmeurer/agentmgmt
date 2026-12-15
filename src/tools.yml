@@ -122,7 +122,7 @@
     - https://github.com/dagoSte/squadra
   details: Local skill and Python toolkit for coordinating Claude Code, Codex, and interactive Cursor windows, with a shared task registry, file-bound checks, non-author reviews, and a browser dashboard.
   price: Free
-  github_stars: 1200
+  github_stars: 1100
   opensource: true
   os: [macos]
 
@@ -195,7 +195,7 @@
     - https://github.com/davidondrej/cloudroom-core
   details: Desktop app that runs Claude Code, Codex, Pi, OpenCode, Cursor, and other agents locally or in sandboxed cloud threads, with subagents on any model via OpenRouter.
   price: Freemium
-  github_stars: 2500
+  github_stars: 2600
   opensource: true
   os: [macos, linux]
 
@@ -275,7 +275,7 @@
     - https://x.com/OpenHandsDev
   details: Open-source platform for software engineering agents, with a local GUI, CLI, SDK, and hosted cloud.
   price: Freemium
-  github_stars: 95000
+  github_stars: 96000
   opensource: true
   os: [macos, linux, windows, web]
 
@@ -307,7 +307,7 @@
     - https://github.com/zeronsh/zeron
   details: Native workspace for managing coding agents, with live diffs and optional multi-device session control.
   price:
-  github_stars: 3900
+  github_stars: 4000
   opensource: true
   os: [macos, linux, windows]
 
@@ -448,7 +448,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 179000
+  github_stars: 183000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -626,7 +626,7 @@
     - https://x.com/getAsterisk
     - https://github.com/winfunc/opcode
   price: Free
-  github_stars: 22000
+  github_stars: 23000
   opensource: true
   os: [macos, linux]
 
@@ -786,7 +786,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 99000
+  github_stars: 101000
   opensource: true
   os: [macos, linux, windows]
 
