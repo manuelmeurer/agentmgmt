@@ -448,7 +448,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 183000
+  github_stars: 186000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -626,7 +626,7 @@
     - https://x.com/getAsterisk
     - https://github.com/winfunc/opcode
   price: Free
-  github_stars: 23000
+  github_stars: 22000
   opensource: true
   os: [macos, linux]
 
@@ -655,7 +655,7 @@
   links:
     - https://github.com/ogulcancelik/herdr
   price: Free
-  github_stars: 55000
+  github_stars: 56000
   opensource: true
   os: [macos, linux]
 
@@ -786,7 +786,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 101000
+  github_stars: 102000
   opensource: true
   os: [macos, linux, windows]
 
