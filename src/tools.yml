@@ -1,3 +1,14 @@
+- name: Kansei
+  url: https://usekansei.com/
+  links:
+    - https://github.com/w22dev/kansei-server
+    - https://apps.apple.com/app/id6840417886
+  details: Native Mac app where Claude Code, Codex, Cursor, Antigravity and any ACP or command-line agent work side by side on one Workspace of plain local files that they build and keep up to date, so one agent can carry on where another stopped. A lead agent hands work to the others. Shows each subscription's usage limits. iPhone and iPad companion over your own network. Free for two agents; Pro is a one-time purchase. Requires macOS 26+ and Apple silicon. Server source is public under FSL-1.1-ALv2; the apps are closed.
+  price: Freemium
+  github_stars: 0
+  opensource: false
+  os: [macos, ios]
+
 - name: Kangentic
   url: https://kangentic.com/
   links:
