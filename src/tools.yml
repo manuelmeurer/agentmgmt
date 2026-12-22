@@ -976,3 +976,13 @@
   github_stars: 12000
   opensource: true
   os: [macos, linux, windows, web, ios, android]
+
+- name: Orkas
+  url: https://orkas.ai/claude-code-opencode-cline-orchestration/?source=gh_agentmgmt
+  links:
+    - https://github.com/Orkas-AI/Orkas
+  details: Local-first desktop workspace that coordinates installed Claude Code, Codex and OpenCode sessions alongside specialist agents, with shared project context and scheduled tasks.
+  price: Freemium
+  github_stars: 6461
+  opensource: true
+  os: [macos, windows]
