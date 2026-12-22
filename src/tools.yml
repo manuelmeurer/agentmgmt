@@ -144,7 +144,7 @@
     - https://discord.gg/BdMyubeAZn
   details: Keyboard-first desktop app for running Claude Code, Codex, Aider, Goose, and any terminal agent in parallel Git worktrees, with a CLI and a self-hosted remote daemon for desktop or phone access.
   price: Free
-  github_stars: 700
+  github_stars: 800
   opensource: true
   os: [macos, linux, windows]
 
@@ -459,7 +459,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 201000
+  github_stars: 204000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -797,7 +797,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 107000
+  github_stars: 108000
   opensource: true
   os: [macos, linux, windows]
 
