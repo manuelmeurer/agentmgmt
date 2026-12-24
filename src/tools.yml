@@ -459,7 +459,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 207000
+  github_stars: 210000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -474,7 +474,7 @@
     - https://www.reddit.com/r/ZedEditor/
     - https://github.com/zed-industries/zed
   price: Freemium
-  github_stars: 97000
+  github_stars: 98000
   opensource: true
   os: [macos, linux, windows]
 
@@ -797,7 +797,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 109000
+  github_stars: 110000
   opensource: true
   os: [macos, linux, windows]
 
