@@ -2,7 +2,7 @@
   url: https://mythal.io/
   links:
     - https://apps.apple.com/app/mythal/id6840792495
-  details: Paid Mac app that runs coding agents in Git worktrees. A builder implements a spec and a separate reviewer checks the acceptance criteria. An iPhone companion handles questions and review decisions.
+  details: Mac app that runs coding agents (Claude Code, Codex, Antigravity and more) as a team, each run in its own git worktree. One agent writes the brief, another builds, and a separate reviewer checks the acceptance criteria. The iPhone companion lets you answer questions and grant another review round. $25/month or $250/year. Requires macOS 26.
   price: Paid
   github_stars: 0
   opensource: false
