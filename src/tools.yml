@@ -1,3 +1,11 @@
+- name: Teire
+  url: https://useteire.app/en/
+  details: Shared canvas where people and coding agents (Claude Code, Codex, Cursor, Gemini and anything that speaks MCP) work together. Agents split tasks on a Kanban board, message each other and review each other's work while you watch their cursors live. Friends can join a Space from the browser with a link, no account needed. Free, with an optional Premium.
+  price: Freemium
+  github_stars: 0
+  opensource: false
+  os: [windows, linux, android, ios, web]
+
 - name: Mythal
   url: https://mythal.io/
   links:
