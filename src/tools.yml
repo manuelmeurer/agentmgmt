@@ -55,7 +55,7 @@
     - https://github.com/5dive-ai/5dive
   details: Open-source, self-hosted AI team that runs Claude Code, Codex and other CLI agents as services on your own Linux server, sharing tasks and checking each other's work, managed from your phone.
   price: Free
-  github_stars: 100
+  github_stars: 200
   opensource: true
   os: [linux, macos, android, web]
 
@@ -469,7 +469,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 213000
+  github_stars: 215000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -676,7 +676,7 @@
   links:
     - https://github.com/ogulcancelik/herdr
   price: Free
-  github_stars: 56000
+  github_stars: 57000
   opensource: true
   os: [macos, linux]
 
@@ -807,7 +807,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 112000
+  github_stars: 113000
   opensource: true
   os: [macos, linux, windows]
 
