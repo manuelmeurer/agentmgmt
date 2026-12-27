@@ -469,7 +469,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 215000
+  github_stars: 216000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -647,7 +647,7 @@
     - https://x.com/getAsterisk
     - https://github.com/winfunc/opcode
   price: Free
-  github_stars: 23000
+  github_stars: 22000
   opensource: true
   os: [macos, linux]
 
@@ -699,7 +699,7 @@
     - https://www.instagram.com/nimbalyst
     - https://github.com/nimbalyst/nimbalyst
   price: Free
-  github_stars: 2200
+  github_stars: 2300
   opensource: true
   os: [macos, linux, windows]
 
@@ -807,7 +807,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 113000
+  github_stars: 114000
   opensource: true
   os: [macos, linux, windows]
 
