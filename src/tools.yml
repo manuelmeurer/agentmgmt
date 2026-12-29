@@ -469,7 +469,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 220000
+  github_stars: 222000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -618,7 +618,7 @@
     - https://github.com/kdlbs/kandev
     - https://discord.gg/gWdCPGcFCD
   price: Free
-  github_stars: 1300
+  github_stars: 1400
   opensource: true
   os: [macos, linux, windows, web]
 
@@ -807,7 +807,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 115000
+  github_stars: 117000
   opensource: true
   os: [macos, linux, windows]
 
