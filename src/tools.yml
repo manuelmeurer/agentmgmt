@@ -216,7 +216,7 @@
     - https://github.com/davidondrej/cloudroom-core
   details: Desktop app that runs Claude Code, Codex, Pi, OpenCode, Cursor, and other agents locally or in sandboxed cloud threads, with subagents on any model via OpenRouter.
   price: Freemium
-  github_stars: 3100
+  github_stars: 3200
   opensource: true
   os: [macos, linux]
 
@@ -228,7 +228,7 @@
     - https://discord.gg/W6Pb8KuHfg
   details: Multi-device web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, & much more. Fully end-to-end encrypted
   price: Free
-  github_stars: 2900
+  github_stars: 3000
   opensource: true
   os: [macos, linux, windows]
 
@@ -469,7 +469,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 222000
+  github_stars: 225000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -807,7 +807,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 117000
+  github_stars: 118000
   opensource: true
   os: [macos, linux, windows]
 
