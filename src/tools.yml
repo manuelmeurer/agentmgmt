@@ -469,7 +469,7 @@
     - https://discord.gg/fzjDKHxv8Q
     - https://github.com/stablyai/orca
   price: Free
-  github_stars: 228000
+  github_stars: 229000
   opensource: true
   os: [macos, linux, windows, android, ios]
 
@@ -657,7 +657,7 @@
     - https://discord.gg/jz8T2uahpH
     - https://github.com/getpaseo/paseo
   price: Free
-  github_stars: 29000
+  github_stars: 30000
   opensource: true
   os: [macos, linux, windows, web, android, ios]
 
@@ -709,7 +709,7 @@
   links:
     - https://github.com/NeuralNomadsAI/CodeNomad
   price: Free
-  github_stars: 2700
+  github_stars: 2800
   opensource: true
   os: [macos, linux, windows, web]
 
@@ -807,7 +807,7 @@
     - https://discord.gg/jn4EGJjrvv
     - https://github.com/pingdotgg/t3code
   price: Free
-  github_stars: 119000
+  github_stars: 120000
   opensource: true
   os: [macos, linux, windows]
 
